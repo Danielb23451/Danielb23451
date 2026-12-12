@@ -1,12 +1,12 @@
 # Hi, I'm Daniel 👋
 
-Developer from Israel. I mostly build backend services, Discord bots and real-time tools.
+Developer from Israel. I build backend services, Discord bots and real-time alert tools.
 
-## Featured
+## Projects
 
-- **[RedAlert-Web](https://github.com/Danielb23451/RedAlert-Web)** — real-time Israeli rocket-alert website
-- **[day-trader-skill](https://github.com/Danielb23451/day-trader-skill)** — Claude skills for day trading: scanning, news, entries/exits, risk
-- **[shotup](https://github.com/Danielb23451/shotup)** — current project
+- **[RedAlert-FiveM](https://github.com/RedAlert-IL/RedAlert-FiveM)** — real-time Red Alert (Tzeva Adom) notifications for FiveM servers, by [RedAlert-IL](https://github.com/RedAlert-IL)
+
+Older projects (not updated since before 2025) are listed in [OLD-PROJECTS.md](OLD-PROJECTS.md).
 
 ## Stack
 
@@ -14,4 +14,4 @@ Node.js · TypeScript · Express · Discord.js · MongoDB · SQLite · Python ·
 
 ## Contact
 
-📫 danielb@danielb-dev.xyz · 🌐 [danielb-dev.xyz](https://danielb-dev.xyz)
+📫 danielb@danielb-dev.space · 🌐 [danielb-dev.space](https://danielb-dev.space)
